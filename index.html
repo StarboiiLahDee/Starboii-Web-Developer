@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starboii Web Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+body{
+background:#0b1120;
+color:white;
+}
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.8);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+.logo-icon{
+width:65px;
+height:65px;
+border-radius:18px;
+background:linear-gradient(135deg,#00c3ff,#004cff);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+font-weight:bold;
+box-shadow:0 0 20px #00c3ff;
+}
+.logo-text h1{
+font-size:26px;
+color:#00c3ff;
+}
+.logo-text p{
+font-size:12px;
+letter-spacing:3px;
+color:#ddd;
+}
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+nav ul li{
+position:relative;
+}
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+/* DROPDOWN */
+.dropdown-content{
+display:none;
+position:absolute;
+top:30px;
+left:0;
+background:#111827;
+min-width:240px;
+border-radius:10px;
+overflow:hidden;
+}
+.dropdown-content a{
+display:block;
+padding:12px 15px;
+}
+.dropdown-content a:hover{
+background:#00c3ff;
+color:black;
+}
+.dropdown:hover .dropdown-content{
+display:block;
+}
+/* HERO */
+.hero{
+min-height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:120px 10%;
+}
+.hero-container{
+display:flex;
+flex-wrap:wrap;
+gap:50px;
+align-items:center;
+justify-content:center;
+}
+.hero-image img{
+width:350px;
+max-width:100%;
+border-radius:20px;
+border:4px solid #00c3ff;
+box-shadow:0 0 30px rgba(0,195,255,.8);
+}
+.hero-content{
+max-width:600px;
+}
+.hero-content h2{
+font-size:4rem;
+color:#00c3ff;
+text-shadow:0 0 15px #00c3ff;
+}
+.hero-content p{
+margin:20px 0;
+font-size:18px;
+line-height:1.8;
+}
+.btn{
+display:inline-block;
+padding:15px 30px;
+margin:10px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+.call-btn{
+background:#00c3ff;
+color:black;
+}
+.whatsapp-btn{
+background:#25D366;
+color:white;
+}
+.btn:hover{
+transform:translateY(-5px);
+}
+/* SECTION */
+section{
+padding:90px 10%;
+}
+.section-title{
+text-align:center;
+font-size:2.5rem;
+color:#00c3ff;
+margin-bottom:40px;
+}
+/* ABOUT */
+.about{
+background:#111827;
+text-align:center;
+}
+.about p{
+max-width:900px;
+margin:auto;
+line-height:1.8;
+font-size:18px;
+}
+/* SERVICES */
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+.card:hover{
+transform:translateY(-10px);
+}
+.card h3{
+color:#00c3ff;
+margin-bottom:15px;
+}
+/* CLASSES */
+.classes{
+text-align:center;
+background:#111827;
+}
+.class-box{
+max-width:600px;
+margin:auto;
+background:#1e293b;
+padding:40px;
+border-radius:20px;
+border:2px solid #00c3ff;
+}
+.price{
+font-size:50px;
+font-weight:bold;
+color:#00c3ff;
+margin:20px 0;
+}
+/* CONTACT FORM */
+.contact-form form{
+max-width:700px;
+margin:auto;
+}
+input, textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+background:#1e293b;
+color:white;
+}
+textarea{
+height:180px;
+resize:none;
+}
+button{
+width:100%;
+padding:15px;
+background:#00c3ff;
+border:none;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+}
+/* FOOTER */
+footer{
+background:#020617;
+text-align:center;
+padding:25px;
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">
+<div class="logo-icon">S</div>
+<div class="logo-text">
+<h1>Starboii</h1>
+<p>WEB DEVELOPER</p>
+</div>
+</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li class="dropdown">
+<a href="#">Services ▼</a>
+<div class="dropdown-content">
+<a href="#services">Web Development</a>
+<a href="#services">Website Design</a>
+<a href="#services">Responsive Websites</a>
+<a href="#services">E-Commerce Stores</a>
+<a href="#services">SEO Optimization</a>
+<a href="#services">Website Maintenance</a>
+<a href="#classes">Special Classes - R300</a>
+</div>
+</li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<section class="hero" id="home">
+<div class="hero-container">
+<div class="hero-image">
+<img src="starboii.jpg" alt="Starboii Web Developer">
+</div>
+<div class="hero-content">
+<h2>Starboii Web Developer</h2>
+<p>
+Professional website developer helping businesses,
+students and entrepreneurs build modern websites,
+online stores and digital solutions.
+</p>
+<a href="tel:+27736231186" class="btn call-btn">
+📞 Call 073 623 1186
+</a>
+<a href="https://wa.me/27736231186" class="btn whatsapp-btn">
+💬 WhatsApp
+</a>
+</div>
+</div>
+</section>
+<section class="about">
+<h2 class="section-title">What We Do</h2>
+<p>
+Starboii Web Developer creates professional websites,
+online stores, portfolios and business solutions.
+We help clients establish a strong online presence through
+modern design, responsive layouts, SEO optimization,
+and ongoing website support.
+</p>
+</section>
+<section id="services">
+<h2 class="section-title">Services Offered</h2>
+<div class="services-grid">
+<div class="card">
+<h3>🌐 Web Development</h3>
+<p>Professional custom websites.</p>
+</div>
+<div class="card">
+<h3>🎨 Website Design</h3>
+<p>Beautiful modern designs.</p>
+</div>
+<div class="card">
+<h3>📱 Responsive Websites</h3>
+<p>Works on all devices.</p>
+</div>
+<div class="card">
+<h3>🛒 E-Commerce Stores</h3>
+<p>Sell products online.</p>
+</div>
+<div class="card">
+<h3>🚀 SEO Optimization</h3>
+<p>Improve search rankings.</p>
+</div>
+<div class="card">
+<h3>🔧 Maintenance</h3>
+<p>Website updates and support.</p>
+</div>
+</div>
+</section>
+<section class="classes" id="classes">
+<h2 class="section-title">Special Classes</h2>
+<div class="class-box">
+<p>
+Learn HTML, CSS, JavaScript and website creation with
+one-on-one assistance.
+</p>
+<div class="price">R300</div>
+<p>
+Beginner-friendly web development lessons.
+</p>
+</div>
+</section>
+<section class="contact-form" id="contact">
+<h2 class="section-title">
+Tell Us What You Need Help With
+</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="tel" placeholder="Phone Number">
+<textarea placeholder="Describe what you need help with..." required></textarea>
+<button type="submit">
+Send Request
+</button>
+</form>
+</section>
+<footer>
+<h3>Starboii Web Developer</h3>
+<p>📞 073 623 1186</p>
+<p>Professional Website Solutions</p>
+</footer>
+</body>
+</html>
